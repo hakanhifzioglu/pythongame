@@ -40,6 +40,11 @@ def main():
                 print("Game over!")
                 sys.exit(0)
 
+            for bullet in shots:
+                if bullet.collision(aster):
+                    bullet.kill()
+                    aster.split()
+
         pygame.display.flip()
         dt = clock.tick(60) / 1000
         
