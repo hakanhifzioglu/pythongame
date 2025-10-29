@@ -22,9 +22,6 @@ class Asteroid(CircleShape):
         v1 = self.velocity.copy().rotate(angle)*1.2
         v2 = self.velocity.copy().rotate(-angle)*1.2
 
-        print(f"[split] angle={angle:.2f} deg | speed={self.velocity.length():.2f} -> "
-          f"v1={v1.length():.2f}, v2={v2.length():.2f}")
-
         aster1 = Asteroid(self.position.x,self.position.y,new_radius)
         aster1.velocity = v1
         aster2 = Asteroid(self.position.x,self.position.y,new_radius)
